@@ -1,6 +1,6 @@
-# 🧠 LSTM Sequential Text Generation on Sentiment140 Tweets
+# 🧠 LSTM Sequential Text Generation on Movie Data
 
-This project demonstrates **word-level text generation** using a **Long Short-Term Memory (LSTM)** network trained on the **Sentiment140** dataset — a collection of **1.6 million tweets** labeled for sentiment analysis.  
+This project demonstrates **word-level text generation** using a **Long Short-Term Memory (LSTM)** network trained on the **Movie Data** dataset — a collection of **1 million** labeled for sentiment analysis.  
 
 Instead of predicting sentiment, this project focuses on learning **language patterns** within tweets to generate new text sequences word-by-word, building a foundation for text-based generative models.
 
@@ -16,7 +16,7 @@ The model is trained to predict the **next word** given a sequence of words. It 
 
 ## 🧩 Key Features
 
-- Trained on **1.6 million tweets** from the **Sentiment140** dataset  
+- Trained on **1 million ** from the **Movie** dataset  
 - Complete **data cleaning and preprocessing pipeline** (stopword removal, lemmatization, punctuation stripping, etc.)  
 - Custom **sequence formation and batch generation** for memory-efficient training  
 - Configurable **vocabulary size**, **sequence length**, and **batch size**  
